@@ -50,4 +50,4 @@ name으로 구분함
 * ant
 
 
-참고 : http://lofty87.tistory.com/8
+참고 : http://srand.tistory.com/entry/apache-Ant-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0
